@@ -2,9 +2,13 @@
 
 ## How to init a new TS project?
 ###### Testing with jest in TypeScript
-https://itnext.io/testing-with-jest-in-typescript-cc1cd0095421 
+https://itnext.io/testing-with-jest-in-typescript-cc1cd0095421 <br>
+https://www.typescriptlang.org/docs/handbook/tsconfig-json.html <br>
+https://bobbyhadz.com/blog/typescript-cannot-use-import-statement-outside-module
 
 ## What is package.json?
+
+https://docs.npmjs.com/cli/v8/configuring-npm/package-json#dependencies <br>
 
 package.json is a file used in Node.js projects to define the project's metadata, including its name, version, dependencies, scripts, and other configuration information.
 
